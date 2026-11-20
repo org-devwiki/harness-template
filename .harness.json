@@ -1,0 +1,9 @@
+{
+  "branch": "main",
+  "commands": {
+    "compile": "",
+    "final_gate": "",
+    "target_test": ""
+  },
+  "source": "https://github.com/org-devwiki/devwiki101_harness.git"
+}
