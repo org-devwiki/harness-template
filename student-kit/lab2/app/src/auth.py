@@ -20,7 +20,7 @@ def _digest(password, salt):
     return hashlib.pbkdf2_hmac('sha256', password.encode(), bytes.fromhex(salt), 100000).hex()
 
 def signup(email, password):
-    if not email or not password:
+    if not email.strip() or not password.strip():
         return False
     users = _load()
     if email in users:
@@ -31,7 +31,7 @@ def signup(email, password):
     return True
 
 def login(email, password):
-    if not email or not password:
+    if not email.strip() or not password.strip():
         return False
     user = _load().get(email)
     if not user:
