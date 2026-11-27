@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>로그인 · 모아</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <aside class="intro">
+      <a class="brand" href="/" aria-label="모아 홈"><span class="mark">m</span> 모아</a>
+      <div class="intro-copy"><span class="eyebrow">YOUR EVERYDAY SPACE</span><h1>당신의 하루가<br>모이는 곳.</h1><p>작은 시작부터 새로운 가능성까지.<br>모아에서 나만의 공간을 만나보세요.</p></div>
+      <div class="art" aria-hidden="true"><div class="orb one"></div><div class="orb two"></div><div class="orb three"></div><span class="art-label">A little space. A fresh start.</span></div>
+      <span class="copyright">© 2026 모아</span>
+    </aside>
+    <section class="content" aria-label="계정">
+      <p class="top-note">반가워요. 오늘도 함께해요.</p>
+      <div id="loading" role="status">계정을 확인하고 있어요…</div>
+      <div id="auth" hidden>
+        <div class="tabs" role="group" aria-label="계정 메뉴"><button id="login-tab" class="active" type="button" aria-pressed="true">로그인</button><button id="register-tab" type="button" aria-pressed="false">회원가입</button></div>
+        <h2 id="heading">다시 만나 반가워요</h2>
+        <p id="description" class="muted">이메일로 나만의 공간에 로그인하세요.</p>
+        <form id="auth-form">
+          <label for="email">이메일</label><input id="email" name="email" type="email" autocomplete="username" placeholder="hello@example.com" required maxlength="254">
+          <div class="label-row"><label for="password">비밀번호</label><button id="toggle-password" class="text-button" type="button" aria-controls="password" aria-pressed="false">표시</button></div>
+          <input id="password" name="password" type="password" autocomplete="current-password" placeholder="비밀번호를 입력해 주세요" minlength="12" maxlength="128" aria-describedby="password-hint" required>
+          <p id="password-hint" class="hint">비밀번호는 12~128자로 입력해 주세요.</p>
+          <p id="message" class="message" role="alert"></p>
+          <button id="submit" class="primary" type="submit">로그인 <span aria-hidden="true">↗</span></button>
+        </form>
+        <p class="session-note">이 기기에서 7일 동안 로그인 상태가 유지됩니다.</p>
+      </div>
+      <div id="dashboard" hidden><span class="welcome-icon" aria-hidden="true">✓</span><p class="eyebrow">MY SPACE</p><h2>환영합니다!</h2><p class="muted">내 공간에 안전하게 로그인했어요.</p><div class="account"><span>로그인한 계정</span><strong id="user-email"></strong></div><p id="logout-message" class="message" role="alert"></p><button id="logout" class="primary" type="button">로그아웃 <span aria-hidden="true">↗</span></button></div>
+      <footer>나만의 공간, 더 가벼운 시작.</footer>
+    </section>
+  </main>
+</body>
+</html>
